@@ -1,0 +1,38 @@
+{
+  "name": "codex-thread-search",
+  "version": "0.1.0",
+  "description": "Search and reference local Codex threads from chat.",
+  "author": {
+    "name": "jianliang00",
+    "url": "https://github.com/jianliang00"
+  },
+  "homepage": "https://github.com/jianliang00/codex-thread-search",
+  "repository": "https://github.com/jianliang00/codex-thread-search",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "mcp",
+    "plugin",
+    "search",
+    "threads"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Thread Search",
+    "shortDescription": "Find, inspect, and cite previous Codex threads from the current chat",
+    "longDescription": "Codex Thread Search reads local Codex session metadata and rollout logs to list, search, and summarize previous threads without modifying Codex state. It is intended for referencing prior work inside a current Codex conversation.",
+    "developerName": "jianliang00",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Find my previous Codex thread about WeatherKit.",
+      "Reference the Codex thread where we debugged remote desktop.",
+      "List recent Codex threads for this workspace."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

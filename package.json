@@ -1,0 +1,35 @@
+{
+  "name": "codex-thread-search",
+  "version": "0.1.0",
+  "description": "Search and reference local Codex threads from chat.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "jianliang00",
+  "homepage": "https://github.com/jianliang00/codex-thread-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jianliang00/codex-thread-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jianliang00/codex-thread-search/issues"
+  },
+  "keywords": [
+    "codex",
+    "mcp",
+    "plugin",
+    "search",
+    "threads"
+  ],
+  "scripts": {
+    "test": "node --no-warnings --test",
+    "smoke": "node --no-warnings ./scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

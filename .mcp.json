@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "codex-thread-search": {
+      "command": "node",
+      "args": [
+        "--no-warnings",
+        "./src/server.mjs"
+      ],
+      "cwd": "."
+    }
+  }
+}
